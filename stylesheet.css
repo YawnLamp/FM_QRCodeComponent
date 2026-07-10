@@ -26,8 +26,12 @@ body {
 }
 
 .wrapper {
+  max-inline-size: 30%;
+  padding-top: 15px;
+  padding-left: 15px;
+  padding-right: 15px;
   background-color: hsl(0, 0%, 100%);
-  display: flex;
+  display: grid;
   border-radius: 10px;
 }
 
@@ -36,4 +40,5 @@ footer {
   bottom: 0;
   left: 0;
   width: 100%;
+  margin-top: 6rem;
 }
