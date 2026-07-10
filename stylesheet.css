@@ -8,6 +8,9 @@ img {
   display: block;
   max-width: 100%;
   border-radius: 10px;
+  height: 275px;
+  width: 100%;
+  object-fit: contain;
 }
 
 p,
@@ -16,6 +19,7 @@ h1 {
 }
 
 body {
+  font-family: "Outfit", sans-serif;
   background-color: hsl(212, 45%, 89%);
   display: flex;
   justify-content: center;
@@ -23,16 +27,36 @@ body {
   padding-top: 10rem;
   padding-left: 10rem;
   padding-right: 10rem;
+  padding-bottom: 10rem;
 }
 
 .wrapper {
-  max-inline-size: 30%;
-  padding-top: 15px;
-  padding-left: 15px;
-  padding-right: 15px;
+  max-inline-size: 40%;
+  padding: 0.5rem;
   background-color: hsl(0, 0%, 100%);
   display: grid;
+  width: 300px;
   border-radius: 10px;
+}
+
+.main-header {
+  color: hsl(218, 44%, 22%);
+  font-weight: 700;
+  font-size: 12px;
+  max-width: 45ch;
+  display: block;
+  text-align: center;
+  padding-left: 2em;
+  padding-right: 2rem;
+}
+
+.para {
+  color: hsl(216, 15%, 48%);
+  font-weight: 400;
+  font-size: 15px;
+  max-width: 25ch;
+  text-align: center;
+  line-height: 1.5;
 }
 
 footer {
